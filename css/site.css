@@ -41,7 +41,7 @@
   --container: 1200px;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
 html { scroll-behavior: smooth; overflow-x: hidden; }
 
@@ -217,9 +217,15 @@ h3 { font-size: 1.3rem; letter-spacing: -0.005em; }
 .hamburger span {
   width: 24px; height: 2px;
   background: currentColor;
-  transition: 0.3s;
+  transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.2s ease;
+  transform-origin: center;
 }
 .hamburger { color: var(--color-ink); }
+/* Bars morph into an X while the menu is open, rather than sitting
+   static behind the panel — aria-expanded is already toggled in JS. */
+.hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ===================== HERO ===================== */
 /* Split, editorial hero: text on a plain canvas, one real photo held in a
@@ -336,10 +342,11 @@ h3 { font-size: 1.3rem; letter-spacing: -0.005em; }
   .hero-split { grid-template-columns: 1fr; gap: 2.5rem; }
   .hero-visual { order: -1; width: 100%; max-width: 320px; margin: 0 auto; }
   .hero-visual-block { right: -1rem; top: 1rem; }
-  /* Top-right instead of overlapping-bottom on mobile: the card's bottom
-     edge now carries an actual button (poster CTA / pamphlet bar), so a
-     badge sitting there would cover it. */
-  .hero-visual-stat { left: auto; right: 0.9rem; top: 0.9rem; bottom: auto; }
+  /* Dropped on mobile entirely: the card itself is narrow and tall here,
+     so the badge has nowhere to sit without covering the card's own
+     text or buttons. The "5 branches" fact is still in the eyebrow
+     above the headline just below. */
+  .hero-visual-stat { display: none; }
 }
 
 /* ===================== SPECIALS STRIP (home teaser) ===================== */
@@ -783,19 +790,30 @@ h3 { font-size: 1.3rem; letter-spacing: -0.005em; }
 @media (max-width: 780px) {
   .main-nav {
     position: fixed;
-    top: 0; right: -100%;
+    top: 0; right: 0;
     width: min(320px, 82vw);
     height: 100vh;
     background: var(--color-dark);
     padding: 7rem 2rem 2rem;
-    transition: right 0.3s ease;
+    /* transform, not a layout property like `right` — keeps the slide-in
+       on the compositor so it stays smooth even on slower phones. */
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: -12px 0 32px rgba(0,0,0,0.25);
   }
-  .main-nav.open { right: 0; }
+  .main-nav.open { transform: translateX(0); }
   .main-nav .nav-list { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
   .main-nav .nav-link, .site-header .main-nav .nav-link { color: #fff !important; }
   .hamburger { display: flex; }
-  .nav-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 199; }
-  .nav-overlay.show { display: block; }
+  .nav-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 199;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+  .nav-overlay.show { opacity: 1; pointer-events: auto; }
   .hero-trust { gap: 1.1rem 1.6rem; }
   .visit-cards { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
