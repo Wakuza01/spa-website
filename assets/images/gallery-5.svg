@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1E1D"/>
+      <stop offset="40%" style="stop-color:#1a3432"/>
+      <stop offset="100%" style="stop-color:#0a1515"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff3c4;stop-opacity:0.6"/>
+      <stop offset="60%" style="stop-color:#C9A96E;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#C9A96E;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="accent5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#C9A96E;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#C9A96E;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="candle5"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow5"><feDropShadow dx="0" dy="10" stdDeviation="15" flood-opacity="0.4"/></filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bg5)"/>
+
+  <!-- Wall texture lines -->
+  <g stroke="rgba(255,255,255,0.03)" stroke-width="1" fill="none">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="100" y1="0" x2="100" y2="600"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="300" y1="0" x2="300" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="500" y1="0" x2="500" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+    <line x1="700" y1="0" x2="700" y2="600"/>
+  </g>
+
+  <!-- Floor -->
+  <rect x="0" y="480" width="800" height="120" fill="#0a1010"/>
+  <rect x="0" y="480" width="800" height="3" fill="rgba(201,169,110,0.3)"/>
+
+  <!-- Ambient glow pool from lamp -->
+  <ellipse cx="400" cy="300" rx="380" ry="320" fill="url(#lampGlow)"/>
+
+  <!-- Hanging pendant lamp -->
+  <line x1="400" y1="0" x2="400" y2="140" stroke="#8a7050" stroke-width="3"/>
+  <path d="M360 140 Q400 160 440 140 L445 200 Q400 215 355 200 Z" fill="#C9A96E"/>
+  <path d="M365 145 Q400 162 435 145 L440 195 Q400 210 360 195 Z" fill="#b8945a"/>
+  <!-- Lamp glow -->
+  <ellipse cx="400" cy="195" rx="20" ry="8" fill="#fff8e8" opacity="0.9"/>
+  <ellipse cx="400" cy="210" rx="150" ry="100" fill="url(#lampGlow)"/>
+
+  <!-- Meditation cushion / zafu -->
+  <ellipse cx="400" cy="490" rx="100" ry="35" fill="#1e4341" filter="url(#shadow5)"/>
+  <ellipse cx="400" cy="483" rx="95" ry="30" fill="#2C5F5D"/>
+  <!-- Cushion pleats -->
+  <ellipse cx="400" cy="483" rx="85" ry="24" fill="#3a7a78" opacity="0.5"/>
+  <line x1="320" y1="467" x2="335" y2="499" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="345" y1="460" x2="352" y2="504" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="370" y1="458" x2="372" y2="505" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="395" y1="458" x2="395" y2="505" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="420" y1="458" x2="418" y2="505" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="445" y1="460" x2="440" y2="504" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <line x1="468" y1="465" x2="458" y2="499" stroke="#1e4341" stroke-width="2" opacity="0.6"/>
+  <!-- Gold piping -->
+  <ellipse cx="400" cy="459" rx="95" ry="8" fill="none" stroke="#C9A96E" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="400" cy="506" rx="95" ry="8" fill="none" stroke="#C9A96E" stroke-width="2" opacity="0.7"/>
+
+  <!-- Incense burner -->
+  <rect x="500" y="455" width="60" height="28" rx="8" fill="#2a1f14"/>
+  <rect x="503" y="452" width="54" height="8" rx="4" fill="#3d2c1a"/>
+  <!-- Incense stick -->
+  <rect x="528" y="380" width="3" height="75" rx="1.5" fill="#8a6a38"/>
+  <ellipse cx="529.5" cy="378" rx="4" ry="4" fill="#C9A96E" opacity="0.8"/>
+  <!-- Incense smoke wisps -->
+  <path d="M530 370 Q538 355 530 338 Q522 321 530 304 Q538 287 530 270" stroke="rgba(201,169,110,0.35)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M530 360 Q522 344 530 328" stroke="rgba(201,169,110,0.2)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Singing bowl on floor -->
+  <ellipse cx="250" cy="490" rx="50" ry="16" fill="#8a6a38" opacity="0.4"/>
+  <path d="M200 480 Q250 464 300 480 L299 494 Q250 508 201 494 Z" fill="#C9A96E"/>
+  <ellipse cx="250" cy="480" rx="50" ry="14" fill="#d4b880"/>
+  <ellipse cx="250" cy="480" rx="40" ry="10" fill="#b8945a"/>
+  <ellipse cx="250" cy="480" rx="28" ry="7" fill="#1e4341" opacity="0.6"/>
+
+  <!-- Small candles on floor, scattered -->
+  <!-- Candle group left -->
+  <rect x="140" y="448" width="16" height="35" rx="4" fill="#F7F3EC"/>
+  <ellipse cx="148" cy="444" rx="4.5" ry="7" fill="#ffcc44" filter="url(#candle5)" opacity="0.95"/>
+  <ellipse cx="148" cy="453" rx="45" ry="32" fill="url(#accent5)"/>
+
+  <rect x="170" y="454" width="12" height="28" rx="3" fill="#F7F3EC"/>
+  <ellipse cx="176" cy="450" rx="3.5" ry="5.5" fill="#ffcc44" filter="url(#candle5)" opacity="0.9"/>
+
+  <rect x="155" y="458" width="10" height="22" rx="3" fill="#EDE5D8"/>
+  <ellipse cx="160" cy="455" rx="3" ry="5" fill="#ffcc44" filter="url(#candle5)" opacity="0.85"/>
+
+  <!-- Candle group right -->
+  <rect x="620" y="450" width="16" height="35" rx="4" fill="#F7F3EC"/>
+  <ellipse cx="628" cy="446" rx="4.5" ry="7" fill="#ffcc44" filter="url(#candle5)" opacity="0.95"/>
+  <ellipse cx="628" cy="455" rx="45" ry="32" fill="url(#accent5)"/>
+
+  <rect x="648" y="458" width="12" height="26" rx="3" fill="#F7F3EC"/>
+  <ellipse cx="654" cy="454" rx="3.5" ry="5.5" fill="#ffcc44" filter="url(#candle5)" opacity="0.9"/>
+
+  <rect x="635" y="462" width="10" height="20" rx="3" fill="#EDE5D8"/>
+  <ellipse cx="640" cy="459" rx="3" ry="4.5" fill="#ffcc44" filter="url(#candle5)" opacity="0.85"/>
+
+  <!-- Mandala / zen circle on wall -->
+  <g transform="translate(400, 260)" opacity="0.15">
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#C9A96E" stroke-width="1"/>
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#C9A96E" stroke-width="0.8"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#C9A96E" stroke-width="1"/>
+    <!-- Petal outlines -->
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(0)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(45)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(90)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(135)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(180)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(225)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(270)"/>
+    <ellipse cx="0" cy="-60" rx="18" ry="30" fill="none" stroke="#C9A96E" stroke-width="0.7" transform="rotate(315)"/>
+    <!-- Spokes -->
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#C9A96E" stroke-width="0.5"/>
+    <line x1="-90" y1="0" x2="90" y2="0" stroke="#C9A96E" stroke-width="0.5"/>
+    <line x1="-64" y1="-64" x2="64" y2="64" stroke="#C9A96E" stroke-width="0.5"/>
+    <line x1="64" y1="-64" x2="-64" y2="64" stroke="#C9A96E" stroke-width="0.5"/>
+  </g>
+
+  <!-- Label -->
+  <rect x="240" y="528" width="320" height="50" rx="8" fill="rgba(201,169,110,0.15)" stroke="rgba(201,169,110,0.4)" stroke-width="1"/>
+  <text x="400" y="549" font-family="Georgia, serif" font-size="18" fill="#C9A96E" font-weight="600" text-anchor="middle">Meditation Room</text>
+  <text x="400" y="568" font-family="Arial, sans-serif" font-size="12" fill="rgba(255,255,255,0.6)" text-anchor="middle">Inner stillness &amp; balance</text>
+</svg>

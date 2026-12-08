@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F7F3EC"/>
+      <stop offset="100%" style="stop-color:#EDE5D8"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0d9c0"/>
+      <stop offset="100%" style="stop-color:#e8c9a8"/>
+    </linearGradient>
+    <linearGradient id="mask" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2C5F5D"/>
+      <stop offset="100%" style="stop-color:#1e4341"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#C9A96E;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#C9A96E;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="shadow4"><feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.1"/></filter>
+  </defs>
+
+  <!-- Background: warm cream -->
+  <rect width="800" height="600" fill="url(#bg4)"/>
+
+  <!-- Decorative circles background -->
+  <circle cx="650" cy="100" r="200" fill="rgba(44,95,93,0.05)"/>
+  <circle cx="150" cy="500" r="160" fill="rgba(201,169,110,0.06)"/>
+
+  <!-- Treatment bed / table -->
+  <rect x="150" y="340" width="500" height="140" rx="16" fill="#DDD5C4" filter="url(#shadow4)"/>
+  <rect x="160" y="330" width="480" height="30" rx="10" fill="#EDE5D8"/>
+  <!-- Pillow -->
+  <ellipse cx="400" cy="338" rx="120" ry="24" fill="#F7F3EC"/>
+  <ellipse cx="400" cy="337" rx="110" ry="20" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Person lying down (stylized, top-down view) -->
+  <!-- Torso/body covered with sheet -->
+  <rect x="250" y="355" width="300" height="110" rx="10" fill="#F7F3EC" opacity="0.9"/>
+  <rect x="252" y="357" width="296" height="4" rx="2" fill="#C9A96E" opacity="0.4"/>
+
+  <!-- Head -->
+  <ellipse cx="400" cy="325" rx="60" ry="70" fill="url(#face)" filter="url(#shadow4)"/>
+
+  <!-- Face features -->
+  <!-- Closed eyes (relaxed) -->
+  <path d="M370 310 Q380 305 390 310" stroke="#8a6a50" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M410 310 Q420 305 430 310" stroke="#8a6a50" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M398 315 Q395 325 398 328 Q401 330 404 328 Q407 325 404 315" stroke="#c4a080" stroke-width="1.5" fill="none"/>
+  <!-- Lips (slight smile) -->
+  <path d="M386 338 Q400 344 414 338" stroke="#c4907a" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Facial mask (teal, applied to forehead/cheeks) -->
+  <!-- Forehead mask -->
+  <path d="M355 290 Q400 275 445 290 Q450 298 445 308 Q400 302 355 308 Q350 298 355 290 Z" fill="url(#mask)" opacity="0.85" rx="8"/>
+  <!-- Under-eye mask patches -->
+  <ellipse cx="376" cy="318" rx="18" ry="9" fill="url(#mask)" opacity="0.8" transform="rotate(-5, 376, 318)"/>
+  <ellipse cx="424" cy="318" rx="18" ry="9" fill="url(#mask)" opacity="0.8" transform="rotate(5, 424, 318)"/>
+  <!-- Mask highlights -->
+  <path d="M360 292 Q400 280 440 292" stroke="rgba(58,120,120,0.5)" stroke-width="1" fill="none"/>
+
+  <!-- Cucumber slices on eyes -->
+  <ellipse cx="378" cy="317" rx="14" ry="10" fill="#4a8a50" opacity="0.85"/>
+  <ellipse cx="378" cy="317" rx="11" ry="8" fill="#5a9a60" opacity="0.7"/>
+  <ellipse cx="378" cy="317" rx="5" ry="4" fill="#6aaa70" opacity="0.6"/>
+  <line x1="378" y1="309" x2="378" y2="325" stroke="#3a7a40" stroke-width="0.8" opacity="0.5"/>
+  <line x1="370" y1="317" x2="386" y2="317" stroke="#3a7a40" stroke-width="0.8" opacity="0.5"/>
+  <line x1="372" y1="311" x2="384" y2="323" stroke="#3a7a40" stroke-width="0.8" opacity="0.4"/>
+  <line x1="384" y1="311" x2="372" y2="323" stroke="#3a7a40" stroke-width="0.8" opacity="0.4"/>
+
+  <ellipse cx="422" cy="317" rx="14" ry="10" fill="#4a8a50" opacity="0.85"/>
+  <ellipse cx="422" cy="317" rx="11" ry="8" fill="#5a9a60" opacity="0.7"/>
+  <ellipse cx="422" cy="317" rx="5" ry="4" fill="#6aaa70" opacity="0.6"/>
+  <line x1="422" y1="309" x2="422" y2="325" stroke="#3a7a40" stroke-width="0.8" opacity="0.5"/>
+  <line x1="414" y1="317" x2="430" y2="317" stroke="#3a7a40" stroke-width="0.8" opacity="0.5"/>
+  <line x1="416" y1="311" x2="428" y2="323" stroke="#3a7a40" stroke-width="0.8" opacity="0.4"/>
+  <line x1="428" y1="311" x2="416" y2="323" stroke="#3a7a40" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Hair headband -->
+  <path d="M342 295 Q400 270 458 295" stroke="#2C5F5D" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M342 295 Q400 270 458 295" stroke="#3a7a78" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Side table -->
+  <rect x="600" y="280" width="140" height="200" rx="8" fill="#2a1f14"/>
+  <rect x="605" y="275" width="130" height="12" rx="4" fill="#3d2c1a"/>
+  <!-- Table items -->
+  <!-- Small bowl -->
+  <ellipse cx="640" cy="298" rx="25" ry="10" fill="#C9A96E" opacity="0.8"/>
+  <path d="M615 295 Q640 285 665 295 L663 305 Q640 312 617 305 Z" fill="#b8945a"/>
+  <ellipse cx="640" cy="295" rx="20" ry="7" fill="#d4b880"/>
+  <!-- Cream/moisturizer tube -->
+  <rect x="670" y="278" width="18" height="55" rx="9" fill="#F7F3EC"/>
+  <rect x="672" y="275" width="14" height="8" rx="4" fill="#2C5F5D"/>
+  <text x="679" y="308" font-family="Arial" font-size="5" fill="#2C5F5D" text-anchor="middle">SERUM</text>
+  <!-- Cotton pads -->
+  <ellipse cx="625" cy="320" rx="15" ry="12" fill="white" opacity="0.9"/>
+  <ellipse cx="645" cy="322" rx="14" ry="11" fill="white" opacity="0.85"/>
+  <!-- Dropper bottle -->
+  <rect x="660" y="310" width="20" height="45" rx="5" fill="#1e4341"/>
+  <rect x="667" y="305" width="6" height="10" rx="3" fill="#1e4341"/>
+  <ellipse cx="670" cy="304" rx="4" ry="2" fill="#C9A96E"/>
+
+  <!-- Orchid on table -->
+  <g transform="translate(640, 265)">
+    <!-- Stem -->
+    <path d="M0 0 Q10 -20 5 -45" stroke="#2C5F5D" stroke-width="2" fill="none"/>
+    <!-- Flower -->
+    <ellipse cx="5" cy="-45" rx="10" ry="6" fill="#C9A96E" opacity="0.8" transform="rotate(-20, 5, -45)"/>
+    <ellipse cx="5" cy="-45" rx="10" ry="6" fill="#C9A96E" opacity="0.8" transform="rotate(30, 5, -45)"/>
+    <ellipse cx="5" cy="-45" rx="10" ry="6" fill="#d4b880" opacity="0.7" transform="rotate(80, 5, -45)"/>
+    <circle cx="5" cy="-45" r="4" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="5" cy="-45" r="2" fill="#C9A96E"/>
+    <!-- Bud -->
+    <ellipse cx="12" cy="-30" rx="5" ry="8" fill="#d4b880" opacity="0.7"/>
+  </g>
+
+  <!-- Ambient candle glow -->
+  <rect x="155" y="280" width="16" height="40" rx="4" fill="#F7F3EC"/>
+  <ellipse cx="163" cy="276" rx="4" ry="6" fill="#ffcc44" opacity="0.9"/>
+  <ellipse cx="163" cy="285" rx="35" ry="25" fill="url(#glow4)"/>
+
+  <!-- Label -->
+  <rect x="40" y="490" width="260" height="60" rx="8" fill="rgba(44,95,93,0.9)"/>
+  <text x="60" y="515" font-family="Georgia, serif" font-size="18" fill="#C9A96E" font-weight="600">Luxury Facial</text>
+  <text x="60" y="537" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">Rejuvenating skin treatment</text>
+</svg>

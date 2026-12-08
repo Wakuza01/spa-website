@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F7F3EC"/>
+      <stop offset="100%" style="stop-color:#E8E0D0"/>
+    </linearGradient>
+    <linearGradient id="bottle6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a7a78"/>
+      <stop offset="100%" style="stop-color:#1e4341"/>
+    </linearGradient>
+    <linearGradient id="bottle6b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4b880"/>
+      <stop offset="100%" style="stop-color:#8a6a38"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C9A96E"/>
+      <stop offset="100%" style="stop-color:#a88850"/>
+    </linearGradient>
+    <radialGradient id="wood" cx="40%" cy="40%" r="70%">
+      <stop offset="0%" style="stop-color:#5c3d1e"/>
+      <stop offset="100%" style="stop-color:#3a2010"/>
+    </radialGradient>
+    <filter id="shadow6"><feDropShadow dx="3" dy="6" stdDeviation="8" flood-opacity="0.12"/></filter>
+    <filter id="shadow6b"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.1"/></filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bg6)"/>
+
+  <!-- Subtle background pattern - circles -->
+  <circle cx="700" cy="80" r="180" fill="rgba(44,95,93,0.04)"/>
+  <circle cx="80" cy="500" r="150" fill="rgba(201,169,110,0.05)"/>
+  <circle cx="400" cy="300" r="300" fill="rgba(44,95,93,0.03)"/>
+
+  <!-- Wooden surface (tabletop) -->
+  <rect x="0" y="380" width="800" height="220" fill="url(#wood)"/>
+  <!-- Wood grain lines -->
+  <path d="M0 395 Q400 385 800 395" stroke="rgba(255,255,255,0.06)" stroke-width="1.5" fill="none"/>
+  <path d="M0 420 Q300 408 600 420 Q700 425 800 418" stroke="rgba(255,255,255,0.04)" stroke-width="1" fill="none"/>
+  <path d="M0 450 Q200 440 500 452 Q650 458 800 445" stroke="rgba(255,255,255,0.05)" stroke-width="1.2" fill="none"/>
+  <path d="M0 490 Q400 480 800 490" stroke="rgba(255,255,255,0.04)" stroke-width="1" fill="none"/>
+  <!-- Surface highlight -->
+  <rect x="0" y="380" width="800" height="4" fill="rgba(255,255,255,0.12)"/>
+
+  <!-- Gold tray -->
+  <rect x="200" y="355" width="400" height="10" rx="5" fill="url(#tray)" filter="url(#shadow6)"/>
+  <rect x="195" y="362" width="410" height="40" rx="6" fill="#b8945a" opacity="0.3"/>
+  <rect x="200" y="358" width="400" height="35" rx="5" fill="url(#tray)" opacity="0.6"/>
+  <!-- Tray rim detail -->
+  <rect x="200" y="355" width="400" height="38" rx="5" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+  <rect x="205" y="358" width="390" height="32" rx="4" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+
+  <!-- Skincare product arrangement -->
+  <!-- Product 1: tall serum bottle (dark green) -->
+  <rect x="265" y="215" width="38" height="145" rx="12" fill="url(#bottle6)" filter="url(#shadow6b)"/>
+  <rect x="271" y="207" width="26" height="14" rx="5" fill="#1e4341"/>
+  <rect x="274" y="198" width="20" height="14" rx="6" fill="#C9A96E"/>
+  <rect x="276" y="196" width="16" height="4" rx="2" fill="#a88850"/>
+  <!-- Glass highlight -->
+  <rect x="269" y="222" width="8" height="80" rx="4" fill="rgba(255,255,255,0.12)"/>
+  <!-- Label -->
+  <rect x="268" y="265" width="32" height="60" rx="2" fill="rgba(255,255,255,0.9)"/>
+  <line x1="270" y1="273" x2="298" y2="273" stroke="#2C5F5D" stroke-width="0.8"/>
+  <line x1="270" y1="315" x2="298" y2="315" stroke="#2C5F5D" stroke-width="0.8"/>
+  <text x="284" y="285" font-family="Georgia,serif" font-size="5.5" fill="#2C5F5D" text-anchor="middle" font-weight="600">MICRO</text>
+  <text x="284" y="294" font-family="Georgia,serif" font-size="5.5" fill="#2C5F5D" text-anchor="middle" font-weight="600">SPA</text>
+  <text x="284" y="305" font-family="Arial" font-size="5" fill="#6B6B6B" text-anchor="middle">HYALURONIC</text>
+  <text x="284" y="313" font-family="Arial" font-size="5" fill="#6B6B6B" text-anchor="middle">SERUM</text>
+
+  <!-- Product 2: wide cream jar -->
+  <ellipse cx="355" cy="365" rx="50" ry="16" fill="#a88850" opacity="0.5" filter="url(#shadow6b)"/>
+  <rect x="308" y="318" width="94" height="50" rx="12" fill="url(#bottle6b)"/>
+  <ellipse cx="355" cy="318" rx="47" ry="14" fill="#d4b880"/>
+  <ellipse cx="355" cy="316" rx="42" ry="12" fill="#F7F3EC"/>
+  <!-- Jar lid detail -->
+  <ellipse cx="355" cy="316" rx="38" ry="10" fill="#EDE5D8"/>
+  <circle cx="355" cy="316" r="6" fill="#C9A96E" opacity="0.6"/>
+  <!-- Jar label -->
+  <rect x="315" y="328" width="80" height="28" rx="4" fill="rgba(255,255,255,0.85)"/>
+  <text x="355" y="340" font-family="Georgia,serif" font-size="6" fill="#2C5F5D" text-anchor="middle" font-weight="600">LUXURY CREAM</text>
+  <text x="355" y="350" font-family="Arial" font-size="5" fill="#6B6B6B" text-anchor="middle">Nourishing &amp; Hydrating</text>
+
+  <!-- Product 3: slender face oil dropper -->
+  <rect x="432" y="225" width="30" height="135" rx="10" fill="url(#bottle6)" filter="url(#shadow6b)"/>
+  <rect x="437" y="218" width="20" height="12" rx="4" fill="#1e4341"/>
+  <rect x="441" y="208" width="12" height="14" rx="5" fill="#F7F3EC"/>
+  <ellipse cx="447" cy="207" rx="7" ry="4" fill="#C9A96E" opacity="0.7"/>
+  <!-- Oil inside bottle -->
+  <rect x="436" y="240" width="20" height="90" rx="6" fill="#3a8a40" opacity="0.3"/>
+  <rect x="434" y="228" width="8" height="100" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <!-- Label -->
+  <rect x="435" y="270" width="24" height="55" rx="2" fill="rgba(255,255,255,0.9)"/>
+  <text x="447" y="282" font-family="Georgia,serif" font-size="5" fill="#2C5F5D" text-anchor="middle" font-weight="600">FACE</text>
+  <text x="447" y="291" font-family="Georgia,serif" font-size="5" fill="#2C5F5D" text-anchor="middle" font-weight="600">OIL</text>
+  <text x="447" y="303" font-family="Arial" font-size="4.5" fill="#6B6B6B" text-anchor="middle">Rosehip &amp;</text>
+  <text x="447" y="311" font-family="Arial" font-size="4.5" fill="#6B6B6B" text-anchor="middle">Jojoba</text>
+  <text x="447" y="319" font-family="Arial" font-size="4.5" fill="#6B6B6B" text-anchor="middle">30ml</text>
+
+  <!-- Product 4: eye cream small tube -->
+  <rect x="490" y="310" width="80" height="24" rx="12" fill="#EDE5D8"/>
+  <ellipse cx="570" cy="322" rx="14" ry="12" fill="#EDE5D8"/>
+  <ellipse cx="570" cy="322" rx="10" ry="9" fill="#DDD5C4"/>
+  <rect x="490" y="313" width="75" height="18" rx="9" fill="#F7F3EC"/>
+  <!-- Crimped end -->
+  <rect x="488" y="312" width="8" height="20" rx="2" fill="#DDD5C4"/>
+  <line x1="489" y1="315" x2="495" y2="315" stroke="#C9A96E" stroke-width="1.5"/>
+  <line x1="489" y1="319" x2="495" y2="319" stroke="#C9A96E" stroke-width="1.5"/>
+  <line x1="489" y1="323" x2="495" y2="323" stroke="#C9A96E" stroke-width="1.5"/>
+  <line x1="489" y1="327" x2="495" y2="327" stroke="#C9A96E" stroke-width="1.5"/>
+  <text x="530" y="325" font-family="Arial" font-size="6" fill="#2C5F5D" text-anchor="middle" font-weight="600">EYE REVIVE</text>
+
+  <!-- Scattered rose petals -->
+  <ellipse cx="220" cy="375" rx="12" ry="6" fill="#C9A96E" opacity="0.55" transform="rotate(-25,220,375)"/>
+  <ellipse cx="250" cy="365" rx="9" ry="4.5" fill="#d4b880" opacity="0.5" transform="rotate(15,250,365)"/>
+  <ellipse cx="480" cy="370" rx="11" ry="5.5" fill="#C9A96E" opacity="0.5" transform="rotate(-10,480,370)"/>
+  <ellipse cx="520" cy="360" rx="9" ry="4.5" fill="#d4b880" opacity="0.55" transform="rotate(30,520,360)"/>
+  <ellipse cx="555" cy="372" rx="10" ry="5" fill="#C9A96E" opacity="0.45" transform="rotate(-20,555,372)"/>
+  <ellipse cx="580" cy="358" rx="8" ry="4" fill="#d4b880" opacity="0.5" transform="rotate(10,580,358)"/>
+
+  <!-- Jade roller -->
+  <rect x="590" y="270" width="14" height="90" rx="7" fill="#8a6a38" transform="rotate(20, 597, 315)"/>
+  <ellipse cx="625" cy="260" rx="26" ry="18" fill="#5a9a78" transform="rotate(20, 625, 260)"/>
+  <ellipse cx="625" cy="260" rx="20" ry="14" fill="#6aaa88" transform="rotate(20, 625, 260)"/>
+  <ellipse cx="597" cy="338" rx="18" ry="12" fill="#5a9a78" transform="rotate(20, 597, 338)"/>
+  <ellipse cx="597" cy="338" rx="14" ry="9" fill="#6aaa88" transform="rotate(20, 597, 338)"/>
+
+  <!-- Eucalyptus sprig decoration -->
+  <path d="M680 80 Q700 150 690 250 Q680 350 695 440" stroke="#2C5F5D" stroke-width="3" fill="none" opacity="0.7"/>
+  <ellipse cx="710" cy="110" rx="22" ry="12" fill="#2C5F5D" opacity="0.6" transform="rotate(-30, 710, 110)"/>
+  <ellipse cx="695" cy="150" rx="20" ry="11" fill="#3a7a78" opacity="0.55" transform="rotate(20, 695, 150)"/>
+  <ellipse cx="712" cy="185" rx="21" ry="11" fill="#2C5F5D" opacity="0.6" transform="rotate(-25, 712, 185)"/>
+  <ellipse cx="692" cy="220" rx="19" ry="10" fill="#3a7a78" opacity="0.55" transform="rotate(15, 692, 220)"/>
+  <ellipse cx="710" cy="255" rx="20" ry="10" fill="#2C5F5D" opacity="0.6" transform="rotate(-20, 710, 255)"/>
+  <ellipse cx="694" cy="290" rx="18" ry="9" fill="#3a7a78" opacity="0.5" transform="rotate(10, 694, 290)"/>
+  <ellipse cx="708" cy="320" rx="17" ry="9" fill="#2C5F5D" opacity="0.55" transform="rotate(-15, 708, 320)"/>
+
+  <!-- Second eucalyptus left -->
+  <path d="M105 90 Q88 170 98 270 Q108 360 92 440" stroke="#2C5F5D" stroke-width="2.5" fill="none" opacity="0.6"/>
+  <ellipse cx="75" cy="120" rx="19" ry="10" fill="#2C5F5D" opacity="0.55" transform="rotate(25, 75, 120)"/>
+  <ellipse cx="95" cy="160" rx="18" ry="9" fill="#3a7a78" opacity="0.5" transform="rotate(-20, 95, 160)"/>
+  <ellipse cx="74" cy="198" rx="17" ry="9" fill="#2C5F5D" opacity="0.55" transform="rotate(20, 74, 198)"/>
+  <ellipse cx="96" cy="235" rx="17" ry="8.5" fill="#3a7a78" opacity="0.5" transform="rotate(-15, 96, 235)"/>
+  <ellipse cx="76" cy="270" rx="16" ry="8" fill="#2C5F5D" opacity="0.5" transform="rotate(18, 76, 270)"/>
+
+  <!-- Label -->
+  <rect x="240" y="500" width="320" height="60" rx="8" fill="rgba(44,95,93,0.1)" stroke="rgba(201,169,110,0.5)" stroke-width="1.5"/>
+  <text x="400" y="524" font-family="Georgia, serif" font-size="18" fill="#2C5F5D" font-weight="600" text-anchor="middle">Skincare Rituals</text>
+  <text x="400" y="545" font-family="Arial, sans-serif" font-size="13" fill="#6B6B6B" text-anchor="middle">Premium botanical formulas</text>
+</svg>

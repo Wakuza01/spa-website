@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <!-- Lotus petal mark -->
+  <g transform="translate(0,4)">
+    <ellipse cx="26" cy="28" rx="10" ry="18" fill="#2C5F5D" opacity="0.8" transform="rotate(-20,26,28)"/>
+    <ellipse cx="26" cy="28" rx="10" ry="18" fill="#2C5F5D" opacity="0.6" transform="rotate(20,26,28)"/>
+    <ellipse cx="26" cy="20" rx="6" ry="14" fill="#C9A96E" opacity="0.9"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="56" y="40" font-family="Segoe UI, system-ui, sans-serif" font-size="26" font-weight="800" fill="#2C5F5D" letter-spacing="-1">MicroSpa</text>
+</svg>
