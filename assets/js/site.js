@@ -105,6 +105,41 @@ document.addEventListener('DOMContentLoaded', function () {
     if (nextBtn) nextBtn.addEventListener('click', function () { next(); restart(); });
     if (prevBtn) prevBtn.addEventListener('click', function () { prev(); restart(); });
     if (slides.length > 1) restart();
+
+    // Touch swipe (mobile): drag left/right on the card stack to cycle.
+    var track = slideshow.querySelector('.specials-slide-track');
+    if (track && slides.length > 1) {
+      var touchStartX = 0, touchStartY = 0, touching = false;
+      var SWIPE_THRESHOLD = 40; // px
+
+      track.addEventListener('touchstart', function (e) {
+        touching = true;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      track.addEventListener('touchmove', function (e) {
+        if (!touching) return;
+        // Only steal the gesture once it's clearly horizontal, so the
+        // page can still scroll vertically through this section.
+        var dx = e.touches[0].clientX - touchStartX;
+        var dy = e.touches[0].clientY - touchStartY;
+        if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 10) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
+      track.addEventListener('touchend', function (e) {
+        if (!touching) return;
+        touching = false;
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        var dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > SWIPE_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
+          if (dx < 0) { next(); } else { prev(); }
+          restart();
+        }
+      });
+    }
   }
 
 });
